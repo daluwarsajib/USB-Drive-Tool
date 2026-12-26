@@ -2,7 +2,6 @@
 
 A menu-driven Windows batch file for making USB drives read-only, and for cleaning, formatting and managing them with DiskPart. It is a single file with nothing to install.
 
-<a href="https://www.buymeacoffee.com/mrxbd" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee" height="50"></a>
 
 > [!WARNING]
 > Options 4, 5 and 6 permanently delete everything on the selected drive. Back up your files and check the drive name and size before you continue.
