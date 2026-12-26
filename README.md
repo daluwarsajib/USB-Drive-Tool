@@ -90,7 +90,7 @@ A menu-driven Windows batch file for making USB drives read-only, and for cleani
 
 If this tool helped you, you can support it here:
 
-<a href="https://www.buymeacoffee.com/YOUR_USERNAME" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee" height="50"></a>
+<a href="https://www.buymeacoffee.com/mrxbd" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee" height="50"></a>
 
 Found a bug or have an idea? Open an issue in this repository.
 
